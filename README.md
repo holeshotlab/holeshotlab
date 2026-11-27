@@ -16,7 +16,6 @@ Laboratório de produtos digitais. Ideia, marca, código e lançamento, até sai
 
 ### Prontos
 
-- **Caixa Preta**: organizador financeiro que roda inteiro no computador, sem internet e sem conta.
 - **Otimizar PC**: script que deixa um Windows novo pronto para trabalhar em minutos.
 
 ### Em construção
@@ -24,6 +23,8 @@ Laboratório de produtos digitais. Ideia, marca, código e lançamento, até sai
 - **Canal IA**: canal de vídeos produzido com inteligência artificial.
 
 ---
+
+**Portfólio:** [holeshotlab.github.io](https://holeshotlab.github.io)
 
 **Ferramentas:** JavaScript · Python · PowerShell · HTML/CSS
 
